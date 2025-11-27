@@ -22,17 +22,6 @@ Example Output
 Enter your full name: Nehal Parmar
 Your PAN-like ID is: QWZP P0342 K
 
-Structure:
-
-AAA X S 1234 Z
-│ │ │ │ └── Derived from name (checksum)
-│ │ │ └──────── 4-digit random number
-│ │ └────────────── Surname initial
-│ └────────────────── One from {P, C, G, U}
-└──────────────────────── First 3 random letters
-
----
-
 How It Works
 
 The PAN is built using the following functions:
@@ -44,9 +33,6 @@ The PAN is built using the following functions:
 - `last_digit_number()` → ASCII sum % 26 → 'A' to 'Z'
 
 Each function handles one specific part of the PAN to keep the code modular and clean.
-
----
-
 Compilation & Run
 
 Use GCC:
@@ -54,5 +40,3 @@ Use GCC:
 ```bash
 gcc pan_generator.c -o pan
 ./pan
-
-
